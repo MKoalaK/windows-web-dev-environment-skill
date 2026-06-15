@@ -1,0 +1,4 @@
+interface:
+  display_name: "Windows Web Dev Environment"
+  short_description: "Set up a Windows full-stack web development environment."
+  default_prompt: "Use $windows-web-dev-environment to audit and configure a Windows full-stack web development machine."
